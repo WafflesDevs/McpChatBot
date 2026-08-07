@@ -16,3 +16,5 @@ def multiple(a:int,b:int)->int:
 #Use standard input/output and to rececive and reond to tool function calls!
 if __name__ == "__main__":
     mcp.run(transport="stdio")
+
+print("Math server is running...")
